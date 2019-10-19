@@ -18,3 +18,6 @@ https://www.youtube.com/watch?v=QzulmoOg2JE
 A Neural Network in Python,
 A Neural Network in Python, Part 2: activation functions, bias, SGD, etc.
 http://tuxar.uk/a-neural-network-in-python-part-2-activation-functions-bias-sgd-etc/
+
+**Build a neural network in 15 lines of Python with Keras by squishing it  **
+https://youtu.be/T91fsaG2L0s
